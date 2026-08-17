@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Customer Support & Retention Agent | OrionPulse AI Workforce</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Production-grade AI Support & Retention Agent by OrionPulse. Transform support from a cost center into a 24/7 revenue engine, lead acquisition channel, and churn prevention system." />
+  <meta name="keywords" content="AI Customer Support, OrionPulse, Autonomous CS Agent, Customer Success AI, Lead Generation, Retention AI, Business Intelligence, Customer Support Automation" />
+  <meta name="author" content="OrionPulse Technologies OPC Private Limited" />
+  
+  <meta property="og:title" content="AI Customer Support & Retention Agent | OrionPulse OS" />
+  <meta property="og:description" content="24/7 Autonomous AI Agent for Instant Resolutions, Churn Prevention, Upsell Detection, and Automated Lead Acquisition." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://orionpulse.co.in/agents/customer-support" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI Customer Support Agent | OrionPulse" />
+  <meta name="twitter:description" content="Autonomous Support Intelligence that generates leads and retains revenue 24/7." />
+
+  <!-- Embedded CSS styling for production performance -->
+  <style>
+    /* CSS RESET & VARIABLES */
+    :root {
+      --bg-dark: #05070c;
+      --bg-card: #0d121f;
+      --bg-card-hover: #131b2e;
+      --border: #1e293b;
+      --border-focus: #0047FF;
+      --electric-blue: #0047FF;
+      --electric-blue-glow: rgba(0, 71, 255, 0.35);
+      --cyan-accent: #00f0ff;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --green-success: #10b981;
+      --amber-warning: #f59e0b;
+      --red-danger: #ef4444;
+      --font-display: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: var(--font-body);
+      line-height: 1.5;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    /* TYPOGRAPHY & UTILITIES */
+    h1, h2, h3, h4, .brand-font {
+      font-family: var(--font-display);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: rgba(0, 71, 255, 0.1);
+      border: 1px solid rgba(0, 71, 255, 0.3);
+      color: var(--cyan-accent);
+    }
+
+    .badge-live {
+      background: rgba(16, 185, 129, 0.1);
+      border-color: rgba(16, 185, 129, 0.3);
+      color: var(--green-success);
+    }
+
+    .pulse-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--green-success);
+      box-shadow: 0 0 8px var(--green-success);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+
+    /* HEADER & NAVIGATION */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(5, 7, 12, 0.8);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-group {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+
+    .logo-mark {
+      width: 32px;
+      height: 32px;
+      background: linear-gradient(135deg, var(--electric-blue), var(--cyan-accent));
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1rem;
+      color: #fff;
+    }
+
+    .logo-text {
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+    }
+
+    .logo-text span {
+      color: var(--text-muted);
+      font-weight: 400;
+      font-size: 0.85rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+    }
+
+    .nav-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .nav-link:hover {
+      color: var(--text-main);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.25rem;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--electric-blue);
+      color: #fff;
+      box-shadow: 0 0 20px var(--electric-blue-glow);
+    }
+
+    .btn-primary:hover {
+      background: #003be0;
+      box-shadow: 0 0 30px rgba(0, 71, 255, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: var(--border);
+      color: var(--text-main);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--text-muted);
+    }
+
+    /* HERO SECTION */
+    .hero {
+      padding: 4rem 2rem 3rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-bg-glow {
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 600px;
+      height: 300px;
+      background: radial-gradient(circle, var(--electric-blue-glow) 0%, rgba(5,7,12,0) 70%);
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.1;
+      margin: 1rem 0;
+      background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 780px;
+      margin: 0 auto 2rem;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ARCHITECTURE PIPELINE & WORKFLOW BAR */
+    .pipeline-section {
+      background: rgba(13, 18, 31, 0.6);
+      border-y: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      margin: 1rem 0 3rem;
+    }
+
+    .pipeline-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      overflow-x: auto;
+      padding-bottom: 0.5rem;
+    }
+
+    .pipeline-step {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .pipeline-step .step-num {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: rgba(0, 47, 255, 0.2);
+      border: 1px solid var(--electric-blue);
+      color: var(--cyan-accent);
+      display: grid;
+      place-items: center;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    .pipeline-arrow {
+      color: var(--text-dim);
+      font-size: 0.8rem;
+    }
+
+    /* MAIN WORKSPACE LAYOUT */
+    .workspace {
+      max-width: 1400px;
+      margin: 0 auto 4rem;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 2rem;
+    }
+
+    @media (max-width: 1024px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* SIDEBAR / ONBOARDING CONTROL PANEL */
+    .control-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      height: fit-content;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .panel-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .panel-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form-group label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .form-control {
+      background: rgba(5, 7, 12, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.6rem 0.8rem;
+      color: var(--text-main);
+      font-size: 0.875rem;
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      border-color: var(--electric-blue);
+      box-shadow: 0 0 8px var(--electric-blue-glow);
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 70px;
+    }
+
+    /* DEMO INTERACTIVE SIMULATOR CARD */
+    .agent-stage {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .workspace-tabs {
+      display: flex;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      overflow-x: auto;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      padding: 0.5rem 1rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: var(--transition);
+      white-space: nowrap;
+    }
+
+    .tab-btn.active, .tab-btn:hover {
+      color: var(--text-main);
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .tab-btn.active {
+      border-bottom: 2px solid var(--electric-blue);
+      border-radius: 6px 6px 0 0;
+    }
+
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      position: relative;
+    }
+
+    .card-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .score-value {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1;
+    }
+
+    .score-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-dim);
+    }
+
+    /* AGENT LIVE SIMULATION CONSOLE */
+    .console-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      height: 480px;
+      overflow: hidden;
+    }
+
+    .console-header {
+      padding: 0.75rem 1.25rem;
+      background: rgba(5, 7, 12, 0.5);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .console-body {
+      flex: 1;
+      padding: 1.25rem;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      font-size: 0.85rem;
+    }
+
+    .chat-msg {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+      max-width: 85%;
+    }
+
+    .chat-msg.user {
+      align-self: flex-end;
+    }
+
+    .chat-msg.agent {
+      align-self: flex-start;
+    }
+
+    .msg-bubble {
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      line-height: 1.4;
+    }
+
+    .chat-msg.user .msg-bubble {
+      background: var(--electric-blue);
+      color: #fff;
+    }
+
+    .chat-msg.agent .msg-bubble {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .msg-meta {
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .reasoning-box {
+      background: rgba(0, 71, 255, 0.05);
+      border-left: 2px solid var(--electric-blue);
+      padding: 0.5rem 0.75rem;
+      font-size: 0.75rem;
+      color: var(--cyan-accent);
+      margin-top: 0.4rem;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .console-footer {
+      padding: 0.75rem 1.25rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 0.5rem;
+      background: rgba(5, 7, 12, 0.5);
+    }
+
+    /* HOW IT WORKS / TUTORIAL SECTION */
+    .section-title {
+      text-align: center;
+      margin: 4rem 0 1rem;
+    }
+
+    .section-title h2 {
+      font-size: 1.8rem;
+      color: var(--text-main);
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .how-it-works-grid {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      position: relative;
+    }
+
+    .step-badge {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--electric-blue);
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-card p {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    /* LEAD ACQUISITION & CONVERSION SECTION */
+    .lead-capture-banner {
+      max-width: 1200px;
+      margin: 4rem auto;
+      background: linear-gradient(135deg, rgba(13,18,31,1) 0%, rgba(0,71,255,0.15) 100%);
+      border: 1px solid var(--border-focus);
+      border-radius: 16px;
+      padding: 3rem 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lead-capture-banner h2 {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .lead-capture-banner p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 2rem;
+      font-size: 1rem;
+    }
+
+    .lead-form-inline {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
+      max-width: 500px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .lead-form-inline input {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #020305;
+      border-top: 1px solid var(--border);
+      padding: 3rem 2rem 1.5rem;
+      margin-top: auto;
+    }
+
+    .footer-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr repeat(3, 1fr);
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .footer-container {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 0.75rem;
+      max-width: 320px;
+    }
+
+    .footer-column h4 {
+      font-size: 0.85rem;
+      color: var(--text-main);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .footer-column a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: var(--transition);
+    }
+
+    .footer-column a:hover {
+      color: var(--electric-blue);
+    }
+
+    .footer-bottom {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* TABLES & DATA VISUALIZATIONS */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+
+    .data-table th {
+      background: rgba(5, 7, 12, 0.6);
+      color: var(--text-muted);
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      font-weight: 600;
+    }
+
+    .data-table td {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .data-table tr:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .status-tag {
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      font-weight: 600;
+    }
+
+    .status-tag.high { background: rgba(239, 68, 68, 0.2); color: var(--red-danger); }
+    .status-tag.medium { background: rgba(245, 158, 11, 0.2); color: var(--amber-warning); }
+    .status-tag.low { background: rgba(16, 185, 129, 0.2); color: var(--green-success); }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVIGATION HEADER -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo-group">
+        <div class="logo-mark">O</div>
+        <div class="logo-text">ORIONPULSE <span>/ AI WORKFORCE</span></div>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#intelligence" class="nav-link">BI Intelligence</a>
+        <a href="#lead-capture" class="nav-link">Acquisition</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div style="display: flex; gap: 0.75rem; align-items: center;">
+        <span class="badge badge-live"><span class="pulse-dot"></span> Agent Ready</span>
+        <a href="#lead-capture" class="btn btn-primary">Deploy to OrionPulse</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="overview">
+    <div class="hero-bg-glow"></div>
+    <span class="badge">CATEGORY: CUSTOMER SUPPORT AI AGENTS</span>
+    <h1>AI Customer Support & Retention Intelligence Agent</h1>
+    <p>
+      An autonomous 24/7 digital employee engineered to instantly resolve complex support queries, analyze customer sentiment in real time, identify upsell opportunities, and capture high-intent leads directly into your business growth pipeline.
+    </p>
+    <div class="hero-cta-group">
+      <button class="btn btn-primary" onclick="scrollToDemo()">Test Autonomous Simulator</button>
+      <a href="#how-it-works" class="btn btn-secondary">See Business Intelligence Flow</a>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE PIPELINE BAR -->
+  <section class="pipeline-section">
+    <div class="pipeline-container">
+      <div class="pipeline-step"><span class="step-num">1</span> Information Gathering</div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step"><span class="step-num">2</span> Knowledge & Framework Analysis</div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step"><span class="step-num">3</span> Autonomous Reasoning</div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step"><span class="step-num">4</span> Action & Ticket Execution</div>
+      <span class="pipeline-arrow">→</span>
+      <div class="pipeline-step"><span class="st
